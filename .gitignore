@@ -1,0 +1,36 @@
+# --- KiCad ---
+*-backups/
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+\#auto_saved_files\#
+
+# --- STM32CubeIDE / build output ---
+firmware/**/Debug/
+firmware/**/Release/
+.metadata/
+*.o
+*.d
+*.elf
+*.map
+*.su
+
+# --- PC unit-test builds ---
+firmware/tests/build/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Large raw datasets (download with the script in analysis/) ---
+analysis/data/raw/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
